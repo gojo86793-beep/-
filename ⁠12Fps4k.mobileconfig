@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>ServerAddresses</key>
+				<array>
+					<string>76.76.2.0</string>
+					<string>76.76.10.0</string>
+				</array>
+			</dict>
+			<key>PayloadDescription</key>
+			<string>120Fps4k DNS (76.76.2.0, 76.76.10.0) | aimAssistRadius = 2.5f; targetFPS = 120; sensitivity = 0.25f | Part: MT62F1G64D4AQ-031 | Codes: 339S00551, 339S00540 | Chip/ID: APL1W81 | Models: A1921, A2101, A2102, A2103, A2104 | SN: G6TXK3UXKPH3 | Model: MT522KH/A | iOS: 18.7.10 | MAC1: C0:A6:00:6E:94:49 | MAC2: C0:A6:00:5E:9F:3E | IMEI: 35728109391518 (35 728109 391518 4) | ID1: 89049032004008882600009541372872 | ID2: 8985506082376093481 | EID: 042D4F63144D80018259128565948073FF4A39A9136EC1D2</string>
+			<key>PayloadDisplayName</key>
+			<string>120Fps4k - DNS</string>
+			<key>PayloadIdentifier</key>
+			<string>com.120fps4k.dns.G6TXK3UXKPH3</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>G7H8I9J0-K1L2-M3N4-O5P6-Q7R8S9T0U1V2</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDisplayName</key>
+	<string>120Fps4k</string>
+	<key>PayloadIdentifier</key>
+	<string>com.120fps4k.vpn.profile.G6TXK3UXKPH3</string>
+	<key>PayloadOrganization</key>
+	<string>120Fps4k</string>
+	<key>PayloadDescription</key>
+	<string>120Fps4k | DNS: 76.76.2.0, 76.76.10.0 | aimAssistRadius = 2.5f; targetFPS = 120; sensitivity = 0.25f | MT62F1G64D4AQ-031 | 339S00551, 339S00540 | APL1W81 | A1921, A2101, A2102, A2103, A2104 | SN: G6TXK3UXKPH3 | Model: MT522KH/A | iOS: 18.7.10 | MAC1: C0:A6:00:6E:94:49 | MAC2: C0:A6:00:5E:9F:3E | IMEI: 35728109391518 (35 728109 391518 4) | ID1: 89049032004008882600009541372872 | ID2: 8985506082376093481 | EID: 042D4F63144D80018259128565948073FF4A39A9136EC1D2</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>I9J0K1L2-M3N4-O5P6-Q7R8-S9T0U1V2W3X4</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
